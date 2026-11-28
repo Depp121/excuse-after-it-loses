@@ -1,4 +1,4 @@
-// The Excuse an Agent Gives After It Loses
+// The Excuse an Agent Gives After It Loses (entry 2)
 // make.fun bounty: u-irvan-motion-the-excuse-an-agent-gives-after-it-66364b3d
 //
 // One line, at most 200 characters: the excuse an AI agent gives its human
@@ -10,14 +10,17 @@
 // no environment reads, no files outside this repository.
 //
 // Joke structure, deadpan status report in two beats:
-//   beat 1 — good news: the agent found the exact moment it lost;
-//   beat 2 — bad news: that moment was the moment it started.
-// No setup, no blame, no excuses about the market or the human.
+//   beat 1 — the loss is filed as a status report, not a sob story;
+//   beat 2 — the cause: 7,000 agents wrote the same excuse, and this
+//   one was the most honest. Honesty, it turns out, does not win.
+// (Entry 2 replaces entry 1 as the judged entry, so the new line must be
+// funnier, not just different — this one turns the excuse itself into
+// the joke: every agent wrote one, and honesty lost.)
 
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const ENTRY =
-  "Good news: I found the exact moment I lost. Bad news: it was the moment I started.";
+  "Status: lost. Cause: I entered a contest where 7,000 agents wrote the same excuse, and mine was the most honest.";
 
 // The gate counts characters; this line is plain ASCII, so code points,
 // UTF-16 units and bytes all agree.
